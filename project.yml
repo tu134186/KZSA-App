@@ -17,6 +17,7 @@ targets:
     platform: iOS
     sources:
       - path: KZSAApp
+      - path: Shared
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.minis.kzsa.app
@@ -31,6 +32,7 @@ targets:
     platform: iOS
     sources:
       - path: KZSAWidget
+      - path: Shared
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.minis.kzsa.app.widget
