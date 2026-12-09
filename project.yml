@@ -1,0 +1,38 @@
+name: KZSAApp
+options:
+  bundleIdPrefix: com.minis.kzsa
+  deploymentTarget:
+    iOS: "16.1"
+  createIntermediateGroups: true
+settings:
+  base:
+    CODE_SIGNING_ALLOWED: NO
+    CODE_SIGNING_REQUIRED: NO
+    CODE_SIGN_IDENTITY: ""
+    DEVELOPMENT_TEAM: ""
+    ENABLE_BITCODE: NO
+targets:
+  KZSAApp:
+    type: application
+    platform: iOS
+    sources:
+      - path: KZSAApp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.minis.kzsa.app
+        INFOPLIST_FILE: KZSAApp/Info.plist
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.0"
+    dependencies:
+      - target: KZSAWidget
+        embed: true
+  KZSAWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: KZSAWidget
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.minis.kzsa.app.widget
+        INFOPLIST_FILE: KZSAWidget/Info.plist
+        SWIFT_VERSION: "5.0"
